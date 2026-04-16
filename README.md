@@ -1,7 +1,7 @@
 ## Hi, I'm Rita 👋
 
 
-Focused on computer graphics and game technology, with interest in applying machine learning to interactive systems.
+Focused on world model and game technology, with interest in applying machine learning to interactive systems.
 
 <!--
 **rita19f/rita19f** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
